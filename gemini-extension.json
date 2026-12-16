@@ -6,7 +6,10 @@
     "lanson-live": {
       "url": "https://ctx.lansonai.com/live/mcp",
       "type": "http",
-      "oauth": { "enabled": true }
+      "oauth": {
+        "enabled": true,
+        "scopes": ["live:read"]
+      }
     }
   }
 }
