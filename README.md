@@ -25,7 +25,16 @@ Then authenticate:
 
 ## Consumer Gemini App (no CLI)
 
-Paste the same MCP URL in **gemini.google.com → Settings → Connected Apps → Custom apps**. Use Client ID `gemini` (not `chatgpt`). See the guide in the private `lanson-context-mcp` repo: `marketplace/lanson-live/GEMINI-CUSTOM-APPS.md`.
+In **gemini.google.com → Settings → Connected Apps → Custom apps**:
+
+| Field | Value |
+|-------|--------|
+| MCP Server URL | `https://ctx.lansonai.com/live/mcp` |
+| Client ID | `gemini` (not `chatgpt`) |
+| Authorization URL | `https://auth.lansonai.com/oauth/authorize` |
+| Token URL | `https://auth.lansonai.com/oauth/token` |
+
+Copy the Redirect URI from Gemini (`https://oauth-redirect.googleusercontent.com/r/…`); Lanson Auth already allows that prefix.
 
 ## Links
 
