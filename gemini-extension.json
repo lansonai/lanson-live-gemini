@@ -1,0 +1,12 @@
+{
+  "name": "lanson-live",
+  "version": "1.0.3",
+  "description": "Ultra-fast AI transcription (100×+ real-time speed) with AI refinement, 110+ language translation, and timed subtitles.",
+  "mcpServers": {
+    "lanson-live": {
+      "url": "https://ctx.lansonai.com/live/mcp",
+      "type": "http",
+      "oauth": { "enabled": true }
+    }
+  }
+}
